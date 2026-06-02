@@ -1,0 +1,102 @@
+
+### 📁 `D:\SCET\MEDIGO\app\`
+
+* `Console\Kernel.php`
+* `Exceptions\Handler.php`
+* `Http\Controllers\Controller.php`
+* `Http\Kernel.php`
+* `Http\Middleware\Authenticate.php`
+* `Http\Middleware\EncryptCookies.php`
+* `Http\Middleware\RedirectIfAuthenticated.php`
+* `Http\Middleware\TrimStrings.php`
+* `Http\Middleware\TrustHosts.php`
+* `Http\Middleware\TrustProxies.php`
+* `Http\Middleware\VerifyCsrfToken.php`
+* `Models\User.php`
+* `Providers\AppServiceProvider.php`
+* `Providers\AuthServiceProvider.php`
+* `Providers\EventServiceProvider.php`
+* `Providers\RouteServiceProvider.php`
+
+### 📁 `D:\SCET\MEDIGO\bootstrap\`
+
+* `app.php`
+* `cache\packages.php`
+* `cache\services.php`
+
+### 📁 `D:\SCET\MEDIGO\config\`
+
+* `app.php`
+* `auth.php`
+* `broadcasting.php`
+* `cache.php`
+* `database.php`
+* `filesystems.php`
+* `logging.php`
+* `mail.php`
+* `queue.php`
+* `services.php`
+* `session.php`
+* `view.php`
+
+### 📁 `D:\SCET\MEDIGO\database\`
+
+* `factories\UserFactory.php`
+* `migrations\2014_10_12_000000_create_users_table.php`
+* `migrations\2014_10_12_100000_create_password_resets_table.php`
+* `migrations\2019_08_19_000000_create_failed_jobs_table.php`
+* `migrations\2019_12_14_000001_create_personal_access_tokens_table.php`
+* `seeders\DatabaseSeeder.php`
+
+### 📁 `D:\SCET\MEDIGO\public\`
+
+* `index.php`
+* `.htaccess`
+* `favicon.ico`
+* `robots.txt`
+
+### 📁 `D:\SCET\MEDIGO\resources\`
+
+* `css\app.css`
+* `js\app.js`
+* `lang\en.json`
+* `views\welcome.blade.php`
+
+### 📁 `D:\SCET\MEDIGO\routes\`
+
+* `api.php`
+* `channels.php`
+* `console.php`
+* `web.php`
+
+### 📁 `D:\SCET\MEDIGO\storage\`
+
+* `app\public\`
+* `framework\cache\data\`
+* `framework\sessions\`
+* `framework\views\`
+* `logs\laravel.log`
+
+### 📁 `D:\SCET\MEDIGO\tests\`
+
+* `Feature\ExampleTest.php`
+* `Unit\ExampleTest.php`
+* `TestCase.php`
+
+### 📁 `D:\SCET\MEDIGO\`
+
+* `.editorconfig`
+* `.env.example`
+* `.gitattributes`
+* `.gitignore`
+* `.styleci.yml`
+* `README.md`
+* `artisan`
+* `composer.json`
+* `composer.lock`
+* `package-lock.json`
+* `package.json`
+* `phpunit.xml`
+* `server.php`
+* `webpack.mix.js`
+
